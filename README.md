@@ -61,6 +61,7 @@ My daily C++ coding practice
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gurungsujall/pep-coding-daily/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/gurungsujall/pep-coding-daily/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/gurungsujall/pep-coding-daily/tree/master/0053-maximum-subarray) |
+| [0073-set-matrix-zeroes](https://github.com/gurungsujall/pep-coding-daily/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/gurungsujall/pep-coding-daily/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/gurungsujall/pep-coding-daily/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gurungsujall/pep-coding-daily/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -93,6 +94,7 @@ My daily C++ coding practice
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/gurungsujall/pep-coding-daily/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/gurungsujall/pep-coding-daily/tree/master/0073-set-matrix-zeroes) |
 | [0229-majority-element-ii](https://github.com/gurungsujall/pep-coding-daily/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/gurungsujall/pep-coding-daily/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/gurungsujall/pep-coding-daily/tree/master/0268-missing-number) |
@@ -188,6 +190,7 @@ My daily C++ coding practice
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/gurungsujall/pep-coding-daily/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/gurungsujall/pep-coding-daily/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/gurungsujall/pep-coding-daily/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gurungsujall/pep-coding-daily/tree/master/0463-island-perimeter) |
